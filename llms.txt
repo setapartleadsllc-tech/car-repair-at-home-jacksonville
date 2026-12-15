@@ -5,7 +5,7 @@
 - Type: mobile mechanic (Google category: Car repair and maintenance service)
 - Address: 4434 Marguerite St, Jacksonville, FL 32207
 - Phone: (904) 447-8792
-- Hours: Monday: 7:00 AM – 8:00 PM; Tuesday: 7:00 AM – 8:00 PM; Wednesday: 7:00 AM – 8:00 PM; Thursday: 7:00 AM – 8:00 PM; Friday: 7:00 AM – 8:00 PM; Saturday: 7:00 AM – 8:00 PM; Sunday: 7:00 AM – 8:00 PM
+- Hours: Monday: 7:00 AM to 8:00 PM; Tuesday: 7:00 AM to 8:00 PM; Wednesday: 7:00 AM to 8:00 PM; Thursday: 7:00 AM to 8:00 PM; Friday: 7:00 AM to 8:00 PM; Saturday: 7:00 AM to 8:00 PM; Sunday: 7:00 AM to 8:00 PM
 - Service area: Jacksonville, FL; Pine Forest, Downtown, Southwest, Southside, Riverside, Urban Core, East Arlington, Mandarin, Baymeadows, Sans Pareil
 - Google Maps: https://maps.google.com/?cid=2413149774309070130
 - Website: https://mobileautorepairpros.com/fl/mobile-mechanic-jacksonville-florida/
